@@ -6,6 +6,8 @@
     <title>Document</title>
 </head>
 <body>
-    ${title}
+    <p>This my MVCproject1</p>
+    <p>This project is Correct</p>
+    <p>This project using SpringBoot</p>
 </body>
 </html>
